@@ -1,12 +1,13 @@
 # Hexadecality Composition Mosaics & Relational Datasets
 
-This directory provides the complete, authoritative relational datasets, affine macro-orbit directories, and polygon embedding manifests for the composition mosaics of *Hexadecality*. The data spans equal-block partitions across three circular metric universes:
+This directory provides the complete, authoritative relational datasets, affine macro-orbit directories, and polygon embedding manifests for the composition mosaics of *Hexadecality*. The data spans equal-block partitions across four circular metric universes:
 
 * $\mathbb{Z}\_4$ ($z\_2^2$ universe, 2 monomer orbits)
 * $\mathbb{Z}\_9$ ($z\_3^3$ universe, 1 monomer, 8 trimers = 25 dihedral comosaics)
+* $\mathbb{Z}\_{12}$ ($z\_6^2, z\_4^3, z\_3^4, z\_2^6$ uniform universe, 221 monomers, 689 dimers = 1,599 dihedral comosaics in 910 affine macro-orbits)
 * $\mathbb{Z}\_{16}$ ($z\_4^4$ universe, 14 monomers, 295 dimers, 20,721 tetramers = 83,488 dihedral comosaics in 21,030 affine macro-orbits)
 
-Accompanying monograph: *Hexadecality: The Atlas of Hexadecagonal Compositions* (Gemma Knee & Antigra Vitti, November 2026).
+Accompanying monograph: *Hexadecality: The Atlas of Hexadecagonal Compositions* (Gemma Knee & Antigra Vitti, December 2026; 291 pages).
 
 ---
 
@@ -17,7 +18,7 @@ Accompanying monograph: *Hexadecality: The Atlas of Hexadecagonal Compositions* 
 * [`z16_macro_mosaic_blocks.tsv`](z16_macro_mosaic_blocks.tsv): Relational block decompositions for all 84,120 constituent 4-vertex blocks across the primary macro-orbits, linking each block directly to its parent polygon class in [`polyatlas`](../../polyatlas/data/inngons.tsv).
 * [`z16_mosaics.tsv`](z16_mosaics.tsv): Exhaustive dihedral census of all 83,488 comosaics across all 4 Galois dilation phases ($\mu\_1 = \mathrm{id}, \mu\_3, \mu\_7, \mu\_5$).
 * [`z16_mosaic_blocks.tsv`](z16_mosaic_blocks.tsv): Full relational block decomposition for all 333,952 block records across all 83,488 dihedral comosaics.
-* [`hexadecality_index.txt`](hexadecality_index.txt): Master plate concordance indexing all 21,030 macro-orbits to their exact plate and grid coordinates in the 252-page monograph.
+* [`hexadecality_index.txt`](hexadecality_index.txt): Master plate concordance indexing all 21,030 $\mathbb{Z}\_{16}$ macro-orbits to their exact plate and grid coordinates in the monograph.
 * [`tetramers_full_index.txt`](tetramers_full_index.txt): Full 20,721-tetramer catalogue sorted via the 5-tier natural sorting cascade.
 * [`doublets.json`](doublets.json): Structured JSON array of mutually orthogonal partition doublets on $\mathbb{Z}\_{16}$.
 
@@ -26,6 +27,8 @@ Accompanying monograph: *Hexadecality: The Atlas of Hexadecagonal Compositions* 
 * [`z4_mosaic_blocks.tsv`](z4_mosaic_blocks.tsv): Relational block bridge for $\mathbb{Z}\_4$ (4 block records).
 * [`z9_mosaics.tsv`](z9_mosaics.tsv): Complete catalogue for the $z\_3^3$ universe on $\mathbb{Z}\_9$ (25 comosaics across 9 macro-orbits).
 * [`z9_mosaic_blocks.tsv`](z9_mosaic_blocks.tsv): Relational block bridge for $\mathbb{Z}\_9$ (75 block records).
+* [`z12_mosaics.tsv`](z12_mosaics.tsv): Complete uniform catalogue for $\mathbb{Z}\_{12}$ across $z\_6^2, z\_4^3, z\_3^4, z\_2^6$ (1,599 dihedral comosaics across 910 affine macro-orbits; includes `shape` and `allmos_id` columns).
+* [`z12_mosaic_blocks.tsv`](z12_mosaic_blocks.tsv): Relational block bridge for uniform $\mathbb{Z}\_{12}$ mosaics (7,137 block records; 100% coverage of all `polyatlas` classes of sizes 6, 4, 3, and 2).
 
 ---
 

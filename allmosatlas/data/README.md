@@ -2,7 +2,7 @@
 
 This dataset provides the complete census and combinatorial classification of all **219,467** non-equivalent dihedral composition mosaics (set partitions up to rotation and reflection) across circular rings $\mathbb{Z}\_1$ through $\mathbb{Z}\_{12}$ under the physical symmetries of the dihedral groups $D\_n$.
 
-Accompanying monograph: *An Atlas of Composition Mosaics: The Complete Dihedral Universe from* $\mathbb{Z}\_1$ *to* $\mathbb{Z}\_9$ *(Gemma Knee & Antigra Vitti, November 2026).* The first 1,859 records in this dataset correspond directly to the 1,859 visual cartouches in Chapter 3.
+Accompanying monograph: *An Atlas of Composition Mosaics: Dihedral Lattices from* $\mathbb{Z}\_1$ *to* $\mathbb{Z}\_9$ *and Uniform Mosaics of* $\mathbb{Z}\_{12}$ *(Gemma Knee & Antigra Vitti, December 2026; 86 pages).* The first 1,859 records in this dataset correspond directly to the 33 plates of Chapter 3 ($\mathbb{Z}\_1$--$\mathbb{Z}\_9$), and the 1,599 proper uniform records of $\mathbb{Z}\_{12}$ ($z\_6^2, z\_4^3, z\_3^4, z\_2^6$) correspond to the 28 bonus plates in Section 3.6.
 
 ---
 
@@ -26,13 +26,13 @@ Accompanying monograph: *An Atlas of Composition Mosaics: The Complete Dihedral 
 | $\mathbb{Z}\_3$ | 6 | 5 | 3 | **3** | $2\omega^1 + 1\omega^3$ |
 | $\mathbb{Z}\_4$ | 8 | 15 | 5 | **7** | $3\omega^1 + 2\omega^2 + 2\omega^4$ |
 | $\mathbb{Z}\_5$ | 10 | 52 | 7 | **12** | $2\omega^1 + 10\omega^5$ |
-| $\mathbb{Z}\_6$ | 12 | 203 | 11 | **37** | $4\omega^1 + 3\omega^2 + 6\omega^3 + 12\omega^6 + 12\omega^{12}$ |
-| $\mathbb{Z}\_7$ | 14 | 877 | 15 | **93** | $3\omega^1 + 28\omega^7 + 62\omega^{14}$ |
+| $\mathbb{Z}\_6$ | 12 | 203 | 11 | **37** | $4\omega^1 + 2\omega^2 + 9\omega^3 + 16\omega^6 + 6\omega^{12}$ |
+| $\mathbb{Z}\_7$ | 14 | 877 | 15 | **93** | $2\omega^1 + 57\omega^7 + 34\omega^{14}$ |
 | $\mathbb{Z}\_8$ | 16 | 4,140 | 22 | **354** | $4\omega^1 + 6\omega^2 + 27\omega^4 + 132\omega^8 + 185\omega^{16}$ |
-| $\mathbb{Z}\_9$ | 18 | 21,147 | 30 | **1,350** | $4\omega^1 + 27\omega^3 + 114\omega^9 + 1,205\omega^{18}$ |
-| $\mathbb{Z}\_{10}$ | 20 | 115,975 | 42 | **6,351** | $4\omega^1 + 10\omega^2 + 134\omega^5 + 284\omega^{10} + 5,919\omega^{20}$ |
-| $\mathbb{Z}\_{11}$ | 22 | 678,570 | 56 | **31,950** | $3\omega^1 + 678\omega^{11} + 31,269\omega^{22}$ |
-| $\mathbb{Z}\_{12}$ | 24 | 4,213,597 | 77 | **179,307** | $6\omega^1 + 11\omega^2 + 76\omega^3 + 134\omega^4 + 750\omega^6 + 2,130\omega^{12} + 176,200\omega^{24}$ |
+| $\mathbb{Z}\_9$ | 18 | 21,147 | 30 | **1,350** | $3\omega^1 + 13\omega^3 + 323\omega^9 + 1,011\omega^{18}$ |
+| $\mathbb{Z}\_{10}$ | 20 | 115,975 | 42 | **6,351** | $4\omega^1 + 3\omega^2 + 103\omega^5 + 937\omega^{10} + 5,304\omega^{20}$ |
+| $\mathbb{Z}\_{11}$ | 22 | 678,570 | 56 | **31,950** | $2\omega^1 + 2,208\omega^{11} + 29,740\omega^{22}$ |
+| $\mathbb{Z}\_{12}$ | 24 | 4,213,597 | 77 | **179,307** | $6\omega^1 + 11\omega^2 + 31\omega^3 + 38\omega^4 + 288\omega^6 + 11\omega^8 + 6,885\omega^{12} + 172,037\omega^{24}$ |
 | **Total** | --- | **5,034,584** | **271** | **219,467** | OEIS sequence A084708 |
 
 ---

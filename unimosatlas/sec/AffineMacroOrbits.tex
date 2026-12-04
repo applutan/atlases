@@ -1,4 +1,4 @@
-\section{Affine Macro-Orbit Theory on \texorpdfstring{$\mathbb{Z}_{16}$}{Z16}}
+\section{Affine Macro-Orbit Theory}
 \label{sec:affine-macro-orbits}
 
 \subsection{The Outer Galois Multiplier Group}
@@ -6,9 +6,50 @@
 Let $\operatorname{Aff}(\mathbb{Z}_n) = \{x \mapsto ax + b \pmod n \mid a \in (\mathbb{Z}_n)^\times, b \in \mathbb{Z}_n\}$ denote the affine group of the cyclic ring $\mathbb{Z}_n$. The dihedral group $D_n = \{x \mapsto \pm x + b \pmod n\}$ is a normal subgroup of $\operatorname{Aff}(\mathbb{Z}_n)$. Consequently, the outer quotient group:
 \begin{equation}
 \label{eqn:g-macro-def}
-G_{\text{macro}} = \operatorname{Aff}(\mathbb{Z}_n) / D_n \cong (\mathbb{Z}_n)^\times / \{\pm 1\}
+G_{\text{macro}}(n) = \operatorname{Aff}(\mathbb{Z}_n) / D_n \cong (\mathbb{Z}_n)^\times / \{\pm 1\}
 \end{equation}
-acts naturally as a group of permutations on the set of $D_n$-orbits of composition mosaics.
+acts naturally as a group of permutations on the set of $D_n$-orbits of composition mosaics of \emph{any} fixed shape $\mathbf{z}^\lambda$ on $\mathbb{Z}_n$, whether uniform or non-uniform.
+
+\begin{proposition}[Modulus Determination of Affine Polymer Sizes]
+\label{prop:general-polymer-sizes}
+Let $n \ge 3$ and let $\mathbf{z}^\lambda$ be any partition shape of $n$ (uniform or non-uniform). Because $G_{\text{macro}}(n)$ acts on the set of dihedral $D_n$-mosaics of shape $\mathbf{z}^\lambda$ with order
+\begin{equation}
+\label{eqn:g-macro-order}
+|G_{\text{macro}}(n)| = \frac{\varphi(n)}{2}
+\end{equation}
+every affine macro-orbit (polymer) of shape $\mathbf{z}^\lambda$ has size dividing $\varphi(n)/2$. In particular, the set of permissible polymer lengths is governed exclusively by the modulus $n$---via the group structure of $(\mathbb{Z}_n)^\times / \{\pm 1\}$---and never by the shape $\mathbf{z}^\lambda$.
+\end{proposition}
+
+\begin{proof}
+Every affine map $x \mapsto ax + b \pmod n$ is a bijection of $\mathbb{Z}_n$ and therefore preserves the multiset of block cardinalities $\lambda$. Since $D_n \trianglelefteq \operatorname{Aff}(\mathbb{Z}_n)$, the quotient $G_{\text{macro}}(n)$ has a well-defined action on the $D_n$-orbits of shape $\mathbf{z}^\lambda$. For $n \ge 3$ we have $-1 \not\equiv 1 \pmod n$, so $|\{\pm 1\}| = 2$ and $|G_{\text{macro}}(n)| = |(\mathbb{Z}_n)^\times|/2 = \varphi(n)/2$. By the Orbit--Stabiliser Theorem, the size of every macro-orbit divides $|G_{\text{macro}}(n)|$.
+\end{proof}
+
+Table~\ref{tab:g-macro-spectrum} summarises the outer multiplier group $G_{\text{macro}}(n)$ and its permitted polymer lengths across selected small moduli. Notice that $n = 12$ admits at most dimers ($G_{\text{macro}}(12) \cong C_2$) across \emph{all} $77$ partition shapes of $12$, whilst $n = 16$ is among the smallest moduli yielding cyclic tetramers ($C_4$), and $n = 24$ is the first modulus whose outer group is non-cyclic ($C_2 \times C_2$).
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{Moduli $n$} & $\varphi(n)$ & $G_{\text{macro}}(n)$ & \textbf{Allowed Polymer Sizes} & \textbf{Atlas Reference} \\
+\midrule
+$3, 4, 6$ & $2$ & $C_1$ & $\{1\}$ (monomers only) & $D_4$ (Section~\ref{sec:d4-universe}) \\
+$5, 8, 10, 12$ & $4$ & $C_2$ & $\{1, 2\}$ (monomers, dimers) & $D_{12}$ (Section~\ref{sec:d12-universe}) \\
+$7, 9, 14, 18$ & $6$ & $C_3$ & $\{1, 3\}$ (monomers, trimers) & $D_9$ (Section~\ref{sec:d9-universe}) \\
+$15, 16, 20$ & $8$ & $C_4$ & $\{1, 2, 4\}$ (cyclic tetramers) & $D_{16}$ (Chapters~\ref{chap:geometry}--\ref{chap:tetramers}) \\
+$24$ & $8$ & $C_2 \times C_2$ & $\{1, 2, 4\}$ (Klein-$4$ tetramers) & --- \\
+$11, 22$ & $10$ & $C_5$ & $\{1, 5\}$ (monomers, pentamers) & --- \\
+$13, 21, 26$ & $12$ & $C_6$ & $\{1, 2, 3, 6\}$ (up to hexamers) & --- \\
+\bottomrule
+\end{tabular}
+\caption{\label{tab:g-macro-spectrum}Outer Galois multiplier groups $G_{\text{macro}}(n) \cong (\mathbb{Z}_n)^\times / \{\pm 1\}$ and permissible affine polymer sizes for selected moduli $n \ge 3$}
+\end{table}
+
+\begin{remark}[Dihedral Polymer Size versus Pointed Affine Order]
+Proposition~\ref{prop:general-polymer-sizes} bounds the number of distinct \emph{dihedral} mosaics in a macro-orbit, not the order of an individual affine map acting on \emph{labelled} partitions. On $\mathbb{Z}_{12}$, for instance, the affine spiral $g \colon x \mapsto 5x + 1 \pmod{12}$ satisfies $g^2(x) \equiv x + 6 \pmod{12}$ (a non-trivial half-turn in $D_{12}$) and $g^4(x) \equiv x \pmod{12}$. Iterating $g$ on a labelled partition can therefore trace a four-phase cycle of distinct labelled partitions, even though phases $0$ and $2$ (and phases $1$ and $3$) are dihedrally congruent and the underlying macro-orbit remains a dihedral dimer.
+\end{remark}
+
+Specialising now to the primary arena of this volume, we determine the exact structure of $G_{\text{macro}}(16)$.
 
 \begin{proposition}[Cyclic Structure of the Macro-Group on $\mathbb{Z}_{16}$]
 \label{prop:g-macro-c4}
@@ -47,17 +88,17 @@ H_2 = D_{16} \rtimes \langle \mu_7 \rangle \le \operatorname{Aff}(\mathbb{Z}_{16
 \end{equation}
 of order $64$, whose unit set is $\{1, 7, 9, 15\}$.
 
-We demonstrate such an $x \mapsto 3x \pmod{16}$ inflation with the first block in our example mosaic, $P$, above. This block is the subset $\{0, 2, 7, 9\}$ and is dilated (or inflated) by multiplying each vertex number by $3$, yielding $\{0, 6, 21, 27\}$. The last two elements---having been inflated round the clock, as it were---are not in our ground set except as vertices $5$ and $11$ (via modular arithmetic). So the dilated shape is now the subset $\{0, 5, 6, 11\}$---clearly not the same shape. Dilating again produces $0, 15, 18, 33$---the subset $\{0, 1, 2, 15\}$---and a third dilation yields $0, 3, 6, 45$, i.e.\ $\{0, 3, 6, 13\}$. We know, from the proof above, that a fourth dilation (having come this far without return) \textit{must} return us to the beginning, and $0, 9, 18, 39$---being (modulo $16$) the set $\{0, 2, 7, 9\}$---is indeed that first subset.
+We demonstrate such an $x \mapsto 3x \pmod{16}$ inflation with the first block, $P_1$, in our example mosaic $P$ above. This block is the subset $\{0, 2, 7, 9\}$ and is dilated (or inflated) by multiplying each vertex number by $3$, yielding $\{0, 6, 21, 27\}$. The last two elements---having been inflated round the clock, as it were---are not in our ground set except as vertices $5$ and $11$ (via modular arithmetic). So the dilated shape is now the subset $\{0, 5, 6, 11\}$---clearly not the same shape. Dilating again produces $0, 15, 18, 33$---the subset $\{0, 1, 2, 15\}$---and a third dilation yields $0, 3, 6, 45$, i.e.\ $\{0, 3, 6, 13\}$. We know, from the proof above, that a fourth dilation (having come this far without return) \textit{must} return us to the beginning, and $0, 9, 18, 39$---being (modulo $16$) the set $\{0, 2, 7, 9\}$---is indeed that first subset.
 
-Figure~\ref{fig:inflation-in-action} below illustrates the four dilations of the first subset of partition $P$.
+Figure~\ref{fig:inflation-in-action} below illustrates the four successive dilations of all four blocks $P_1 \dots P_4$ of partition $P$ under $\mu_3$.
 
 \begin{figure}[htbp]
 \centering
 \input{tkz/T00646-1-dil.tkz}
-\caption{\label{fig:inflation-in-action}Successive inflations of subset $\{0, 2, 7, 9\}$}
+\caption{\label{fig:inflation-in-action}Successive inflations of the four blocks of partition $P$ under $\mu_3 \colon x \mapsto 3x \pmod{16}$}
 \end{figure}
 
-The second block of $P$ is $\{1, 4, 10, 11\}$, which maps to numbers $3, 12, 30, 33$---the subset $\{1, 3, 12, 14\}$---which maps again to $3, 9, 36, 42$---the subset $\{3, 4, 9, 10\}$. This maps, for the third time, to $9, 12, 27, 30$---the subset $\{9, 11, 12, 14\}$---which maps for the fourth (and perforce last) time to $27, 33, 36, 42$---the subset $\{1, 4, 10, 11\}$, which is the inevitable second block of $P$ again. The reader should verify that the remaining two blocks, i.e.\ $\{3, 8, 12, 15\}$ and $\{5, 6, 13, 14\}$, perform the same way, and also that at no point in any of the four dilations do the subsets intersect, meaning each stage produces a genuine partition of $\mathbb{Z}_{16}$.
+Row~$2$ of Figure~\ref{fig:inflation-in-action} traces block $P_2 = \{1, 4, 10, 11\}$, which maps to numbers $3, 12, 30, 33$---the subset $\{1, 3, 12, 14\}$---which maps again to $3, 9, 36, 42$---the subset $\{3, 4, 9, 10\}$. This maps, for the third time, to $9, 12, 27, 30$---the subset $\{9, 11, 12, 14\}$---and for the fourth time to $27, 33, 36, 42$---returning to $P_2$. Rows~$3$ and~$4$ exhibit the remaining two blocks, $P_3 = \{3, 8, 12, 15\}$ and $P_4 = \{5, 6, 13, 14\}$, performing in the same way. Crucially, in every column, no two subsets intersect, confirming that each dilation produces a genuine, disjoint partition of $\mathbb{Z}_{16}$.
 
 \subsection{Burnside Spectral Decomposition}
 

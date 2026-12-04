@@ -3,10 +3,10 @@
 
 \section{Taxonomic Ordering Principles}
 
-The $1{,}859$ dihedral composition mosaics across $\mathbb{Z}_1$ through $\mathbb{Z}_9$ are organised according to a four-tier hierarchical classification:
+The dihedral composition mosaics catalogued in this volume are organised according to a four-tier hierarchical classification:
 
 \begin{enumerate}
-    \item \textbf{Tier 1 (Lattice Ring Progression)}: Mosaics are stratified primarily by the underlying circular lattice order $n \in \{1, 2, \dots, 9\}$.
+    \item \textbf{Tier 1 (Lattice Ring Progression)}: Mosaics are stratified primarily by the underlying circular lattice order $n$.
     
     \item \textbf{Tier 2 (Part-Count Stratification)}: Within each ring $\mathbb{Z}_n$, mosaics are stratified by the number of constituent blocks $s = \ell(\lambda) \in \{1, \dots, n\}$, corresponding to the Stirling numbers of the second kind.
     
@@ -70,7 +70,7 @@ The complete analytical inventory across all $219{,}467$ dihedral mosaics on $\m
 
 \begin{enumerate}
     \item \textbf{Master Mosaic Catalogue (\path{data/mosaics.tsv}, \path{data/mosaics.csv})}:
-    Contains all $219{,}467$ records across $\mathbb{Z}_1..\mathbb{Z}_{12}$ ($509$ records on $\mathbb{Z}_1..\mathbb{Z}_8$, $1{,}350$ on $\mathbb{Z}_9$, $6{,}351$ on $\mathbb{Z}_{10}$, $31{,}950$ on $\mathbb{Z}_{11}$, and $179{,}307$ on $\mathbb{Z}_{12}$). Fields include ring order $n$, ring-local ID ($1 \dots M_n$), shape $\lambda$, canonical slash representation, dihedral invariants ($|\mathcal{O}|$, $|\operatorname{Stab}|$, $s_{\text{sym}}$, chirality signature), circular chord energy $E$, polyatlas polygon profile, and the relational \emph{block manifest}. The first $1{,}859$ records correspond directly to the visual plates in Chapter~\ref{chap:visual-atlas}.
+    Contains all $219{,}467$ records across $\mathbb{Z}_1..\mathbb{Z}_{12}$ ($509$ records on $\mathbb{Z}_1..\mathbb{Z}_8$, $1{,}350$ on $\mathbb{Z}_9$, $6{,}351$ on $\mathbb{Z}_{10}$, $31{,}950$ on $\mathbb{Z}_{11}$, and $179{,}307$ on $\mathbb{Z}_{12}$). Fields include ring order $n$, ring-local ID ($1 \dots M_n$), shape $\lambda$, canonical slash representation, dihedral invariants ($|\mathcal{O}|$, $|\operatorname{Stab}|$, $s_{\text{sym}}$, chirality signature), circular chord energy $E$, polyatlas polygon profile, and the relational \emph{block manifest}. The $\mathbb{Z}_1..\mathbb{Z}_9$ records and the proper uniform $\mathbb{Z}_{12}$ strata correspond directly to the visual plates in Chapter~\ref{chap:visual-atlas}.
     
     \item \textbf{Relational Block Bridge (\path{data/mosaic_blocks.tsv}, \path{data/mosaic_blocks.csv})}:
     Contains all constituent blocks across the $219{,}467$ canonical mosaics, linking every block directly into the single inscribed polygon census of \path{polyatlas/data/inngons.tsv}.
